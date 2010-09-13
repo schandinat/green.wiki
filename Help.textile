@@ -1,0 +1,75 @@
+h1. Command line options
+
+<pre>
+green [options] <document1> [<document2> [...]]
+</pre>
+
+Available options:
+
+<b>-fit=</b> with one of <b>none</b>, <b>width</b>, <b>height</b> or <b>page</b> to select the program wide page fitting mode.
+
+h1. Operation commands
+
+h2. Program Operation
+
+h3. Go to next open document 
+<pre> &lt;TAB&gt; </pre>
+
+h3. Go to n-th document 
+<pre> &lt;F&lt;n&gt;&gt; </pre>
+
+h3. Escape current input mode
+<pre> &lt;ESC&gt; </pre>
+
+h3. Quit
+<pre>q</pre>
+
+h2. Document Operation
+
+h3. Scrolling
+
+Scroll left:
+<pre> &lt;ARROW LEFT&gt; </pre>
+Scroll right:
+<pre> &lt;ARROW RIGHT&gt; </pre>
+Scroll up:
+<pre> &lt;ARROW UP&gt; </pre>
+Scroll down:
+<pre> &lt;ARROW DOWN&gt; </pre>
+
+h3. Go to previous page
+<pre> &lt;PAGE UP&gt; </pre>
+
+h3. Go to next page
+<pre> &lt;PAGE DOWN&gt; </pre>
+
+h3. Go to page n
+<pre> g&lt;n&gt;&lt;RETURN&gt; </pre>
+
+h3. Zooming
+
+Zoom in:
+<pre> + </pre>
+Zoom out:
+<pre> - </pre>
+
+h3. Fitting
+
+Disable page fitting mode:
+<pre>fn</pre>
+Fit page width:
+<pre>fw</pre>
+Fit page height:
+<pre>fh</pre>
+Fit whole page:
+<pre>fp</pre>
+
+h3. Search 
+
+Start search for string X:
+<pre> s&lt;X&gt;&lt;RETURN&gt; </pre>
+Show next result:
+<pre>n</pre>
+
+h3. Close document
+<pre>c</pre>
