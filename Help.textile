@@ -73,3 +73,35 @@ Show next result:
 
 h3. Close document
 <pre>c</pre>
+
+h1. Configuration file
+
+h2.  Introduction
+
+In version 0.2 configuration file support was added. If compiled as is the program does the following:
+It looks whether any configuration file was specified on the command line
+<pre>green -config=&lt;configuration file&gt;</pre>
+If not it tries to find a user configuration file
+<pre>$(HOME)/.green.conf</pre>
+If there isn't any it looks for a system configuration file
+<pre>/usr/local/etc/green.conf</pre>
+
+h2.  Example
+
+<pre># This is a sample configuration file
+SCHEME normal
+{
+    Width = 800
+    Height = 600
+}
+
+SCHEME presentation
+{
+    Fullscreen = Yes
+}
+
+DEFAULT_SCHEME normal</pre>
+
+h2.  Format
+
+In general this configuration file is case sensetive if not otherwise noted. The '#' is a comment character which makes the program ignore all characters from this to the end of line.
