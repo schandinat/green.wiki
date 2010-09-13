@@ -1,0 +1,14 @@
+h1. Compiling
+
+<b>Requirements:</b>
+* C Compiler
+* GNU make or similar
+* libpoppler (including development files)
+* libSDL (including devopment files)
+
+Unpack the newest .tgz from the download section, switch to the extracted directory and type "make" in the shell. If all requirements are met and no bug occured you'll have a file called "green" (without any suffix) in the same directory.
+If you are in this directory you can call it by
+<pre>./green</pre>
+Otherwise you can call it
+<pre>/absolut/path/to/the/directory/green</pre>
+There is also the possibility to install it on the system calling "make install".
