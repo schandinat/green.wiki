@@ -104,4 +104,28 @@ DEFAULT_SCHEME normal</pre>
 
 h2.  Format
 
-In general this configuration file is case sensetive if not otherwise noted. The '#' is a comment character which makes the program ignore all characters from this to the end of line.
+In general this configuration file is case sensitive if not otherwise noted. The '#' is a comment character which makes the program ignore all characters from this to the end of line. This is a line based format so the line end character is <b>very</b> important. You may add empty lines or lines with comments everywhere but be carful if reducing newlines.
+
+h3. Definitions
+
+<b>&lt;identifier&gt;</b> : a unique sequence of one or more characters ('a'-'z' lower-case only, '0'-'9' and '_')
+<b>&lt;id list&gt;</b> : a comma seperated line of one or more identifiers
+
+h3. First Level
+
+h4. DEFAULT_SCHEME
+
+<pre>DEFAULT_SCHEME <id list></pre>
+Selects the default scheme that is used if no -scheme command line option is used.
+
+h4. SCHEME
+
+<pre>SCHEME <identifier>
+{
+<Second Level- SCHEME>
+}</pre>
+Defines a new scheme and its properties.
+
+h3. Second Level
+
+h4. SCHEME
