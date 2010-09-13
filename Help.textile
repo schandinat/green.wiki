@@ -8,6 +8,14 @@ Available options:
 
 <b>-fit=</b> with one of <b>none</b>, <b>width</b>, <b>height</b> or <b>page</b> to select the program wide page fitting mode.
 
+h4. Since version 0.2
+
+<b>-width=</b> with an integer greater equal zero (in pixels) to specify the startup window width.
+<b>-height=</b> with an integer greater equal zero (in pixels) to specify the startup window height.
+<b>-fullscreen</b> startup in fullscreen mode.
+<b>-config=</b> with the filename of a valid configuration file to read the specified configuration.
+<b>-scheme=</b> with an &lt;id list&gt; (see below) to select a different scheme.
+
 h1. Operation commands
 
 h2. Program Operation
@@ -104,7 +112,7 @@ DEFAULT_SCHEME normal</pre>
 
 h2.  Format
 
-In general this configuration file is case sensitive if not otherwise noted. The '#' is a comment character which makes the program ignore all characters from this to the end of line. This is a line based format so the line end character is <b>very</b> important. You may add empty lines or lines with comments everywhere but be carful if reducing newlines.
+In general this configuration file is case sensitive if not otherwise noted. The '#' is a comment character which makes the program ignore all characters from this to the end of line. This is a line based format so the line end character is <b>very</b> important. You may add empty lines or lines with comments everywhere but be carful if reducing newlines and do not add newlines between things that are written on one line.
 
 h3. Definitions
 
@@ -129,3 +137,16 @@ Defines a new scheme and its properties.
 h3. Second Level
 
 h4. SCHEME
+
+<pre>!<identifier></pre>
+The '!' is a include/execute-in-place character which allows inclusion of other schemes.
+
+<pre><property> = <value></pre>
+Multiple occurences of the same property are allowed but the last occurence is always used. This is also valid for included schemes.
+
+|_. property |_. allowed values |
+| width | a number greater or equal 0 (in pixels) |
+| height | a number greater or equal 0 (in pixels) |
+| fullscreen | <b>yes</b> or <b>no</b> |
+| fit | <b>none</b>, <b>width</b>, <b>height</b> or <b>page</b> |
+| cursor.visibility | <b>visible</b>, <b>invisible</b> or a timeout greater 0 (in ms) after which a unused cursor goes invisible |
