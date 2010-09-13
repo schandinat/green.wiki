@@ -13,6 +13,7 @@ h4. Since version 0.2
 <b>-width=</b> with an integer greater equal zero (in pixels) to specify the startup window width.
 <b>-height=</b> with an integer greater equal zero (in pixels) to specify the startup window height.
 <b>-fullscreen</b> startup in fullscreen mode.
+<b>-no-fullscreen</b> startup in window mode.
 <b>-config=</b> with the filename of a valid configuration file to read the specified configuration.
 <b>-scheme=</b> with an &lt;id list&gt; (see below) to select a different scheme.
 
@@ -150,3 +151,9 @@ Multiple occurences of the same property are allowed but the last occurence is a
 | fullscreen | <b>yes</b> or <b>no</b> |
 | fit | <b>none</b>, <b>width</b>, <b>height</b> or <b>page</b> |
 | cursor.visibility | <b>visible</b>, <b>invisible</b> or a timeout greater 0 (in ms) after which a unused cursor goes invisible |
+| background.color | (see "Color values" below) |
+| highlight.color | (see "Color values" below) |
+| highlight.alpha | either an integer between 0 (transparent) and 255 (solid) or in percent 0% to 100% |
+
+<b>Color values</b>
+You can use a customized color value using hexadecimal notation "0xRRGGBB" where R, G and B are replaced with the hexadecimal red, green and blue components or you can use a predefined HTML color name: <b>black</b>, <b>gray</b>, <b>silver</b>, <b>white</b>, <b>maroon</b>, <b>red</b>, <b>green</b>, <b>lime</b>, <b>olive</b>, <b>yellow</b>, <b>navy</b>, <b>blue</b>, <b>purple</b>, <b>fuchsia</b>, <b>teal</b> or <b>aqua</b>.
