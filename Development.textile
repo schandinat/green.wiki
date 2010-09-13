@@ -1,0 +1,11 @@
+h1. TODO
+* adapt to a standard build process using configure
+* support packaging/binary distributions
+* making a lot of things configurable (colors, mouse actions, key actions, ...)
+* configuration file support
+* scheme support to allow quickly select between predefined configurations
+* include a real in-program help
+* write other forms of help (man pages, etc.)
+* implement copy & paste
+* support more modes than single page only
+* session support to allow quickly restoring closed sessions
