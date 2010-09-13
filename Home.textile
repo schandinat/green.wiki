@@ -1,1 +1,15 @@
-Welcome to the green wiki!
+green - the PDF reader
+
+Features:
+* uses libpoppler for PDF reading
+* uses SDL to support various frontends (including framebuffer)
+* multiple documents
+* single page mode
+* fit width, height or page
+* zooming
+* goto page
+* search function
+
+Licensed under GNU GPL version 3.
+
+Have fun!
