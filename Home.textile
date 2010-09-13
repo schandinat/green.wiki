@@ -9,6 +9,7 @@ Features:
 * zooming
 * goto page
 * search function
+* scheme support
 
 Licensed under GNU GPL version 3.
 
