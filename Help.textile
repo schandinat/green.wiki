@@ -151,7 +151,7 @@ Multiple occurences of the same property are allowed but the last occurence is a
 | Fullscreen | <b>yes</b> or <b>no</b> |
 | Fit | <b>none</b>, <b>width</b>, <b>height</b> or <b>page</b> |
 | Cursor.Visibility | <b>visible</b>, <b>invisible</b> or a timeout greater 0 (in ms) after which a unused cursor goes invisible |
-| Cursor.Border | size, speed (edit needed) |
+| Cursor.Border | size=<percent>, speed=<frac> |
 | Mouse | turn mouseflag 0 or 1 |
 | Background.Color | (see "Color values" below) |
 | Highlight.Color | (see "Color values" below) |
