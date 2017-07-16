@@ -146,14 +146,16 @@ The '!' is a include/execute-in-place character which allows inclusion of other 
 Multiple occurences of the same property are allowed but the last occurence is always used. This is also valid for included schemes.
 
 |_. property |_. allowed values |
-| width | a number greater or equal 0 (in pixels) |
-| height | a number greater or equal 0 (in pixels) |
-| fullscreen | <b>yes</b> or <b>no</b> |
-| fit | <b>none</b>, <b>width</b>, <b>height</b> or <b>page</b> |
-| cursor.visibility | <b>visible</b>, <b>invisible</b> or a timeout greater 0 (in ms) after which a unused cursor goes invisible |
-| background.color | (see "Color values" below) |
-| highlight.color | (see "Color values" below) |
-| highlight.alpha | either an integer between 0 (transparent) and 255 (solid) or in percent 0% to 100% |
+| Width | a number greater or equal 0 (in pixels) |
+| Height | a number greater or equal 0 (in pixels) |
+| Fullscreen | <b>yes</b> or <b>no</b> |
+| Fit | <b>none</b>, <b>width</b>, <b>height</b> or <b>page</b> |
+| Cursor.Visibility | <b>visible</b>, <b>invisible</b> or a timeout greater 0 (in ms) after which a unused cursor goes invisible |
+| Cursor.Border | size, speen (edit needed) |
+| Mouse | turn mouseflags 0 or 1 |
+| Background.Color | (see "Color values" below) |
+| Highlight.Color | (see "Color values" below) |
+| Highlight.Alpha | either an integer between 0 (transparent) and 255 (solid) or in percent 0% to 100% |
 
 <b>Color values</b>
 You can use a customized color value using hexadecimal notation "0xRRGGBB" where R, G and B are replaced with the hexadecimal red, green and blue components or you can use a predefined HTML color name: <b>black</b>, <b>gray</b>, <b>silver</b>, <b>white</b>, <b>maroon</b>, <b>red</b>, <b>green</b>, <b>lime</b>, <b>olive</b>, <b>yellow</b>, <b>navy</b>, <b>blue</b>, <b>purple</b>, <b>fuchsia</b>, <b>teal</b> or <b>aqua</b>.
